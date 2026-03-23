@@ -1,0 +1,19 @@
+{
+  "name": "cypress-hw-7.6",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:desktop:headed": "cypress run --headed --browser chrome --config viewportWidth=1366,viewportHeight=768",
+    "test:desktop:headless": "cypress run --browser electron --config viewportWidth=1366,viewportHeight=768",
+    "test:mobile:headed": "cypress run --headed --browser chrome --config viewportWidth=414,viewportHeight=896",
+    "test:mobile:headless": "cypress run --browser electron --config viewportWidth=414,viewportHeight=896"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.12.0"
+  }
+}
